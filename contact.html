@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Christ Fitness Coach Sportif</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="site-header">
+    <div class="nav-inner">
+        <a href="index.html" class="nav-logo"><div class="logo-line"></div>Christ <span>.Fitness</span></a>
+        <nav><ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="about.html">À Propos</a></li>
+            <li><a href="service.html">Services</a></li>
+            <li><a href="témoignages.html">Témoignages</a></li>
+            <li><a href="contact.html" class="active nav-cta">Contact</a></li>
+        </ul></nav>
+        <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+</header>
+<div class="mobile-menu" id="mobile-menu">
+    <a href="index.html">Accueil</a>
+    <a href="about.html">À Propos</a>
+    <a href="service.html">Services</a>
+    <a href="témoignages.html">Témoignages</a>
+    <a href="contact.html" class="menu-cta active">Contact</a>
+</div>
+
+<section class="hero-contact">
+    <div class="hero-content">
+        <div class="hero-tag">Contact</div>
+        <h1>PARLONS<br>DE VOTRE<br><em>PROJET</em></h1>
+        <p class="hero-sub">Prêt à Commencer ?</p>
+        <p class="hero-desc">Première consultation gratuite et sans engagement. Réponse garantie sous 24h.</p>
+    </div>
+    <div class="hero-number">24H</div>
+    <div class="scroll-hint">Défiler</div>
+</section>
+
+<section class="contact-section">
+    <div class="contact-wrap">
+
+        <!-- INFOS -->
+        <div class="reveal">
+            <div class="section-label">Coordonnées</div>
+            <h2 class="contact-info" style="font-family:var(--font-display);font-size:1.8rem;font-weight:700;text-transform:uppercase;margin-bottom:36px;">MES <span style="color:var(--red)">COORDONNÉES</span></h2>
+
+            <div class="info-items">
+                <div class="info-item">
+                    <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
+                    <div class="text-box">
+                        <h3>Appelez-moi</h3>
+                        <p><a href="tel:+33612345678">+229 01 69 69 82 69</a></p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="icon-box"><i class="fa-brands fa-whatsapp"></i></div>
+                    <div class="text-box">
+                        <h3>WhatsApp</h3>
+                        <p><a href="https://wa.me/33612345678" target="_blank">+229 01 61 97 52 64</a></p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
+                    <div class="text-box">
+                        <h3>Email</h3>
+                        <p><a href="mailto:coach@email.fr">ernaudanagonouga@gmail.com</a></p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="icon-box"><i class="fa-solid fa-location-dot"></i></div>
+                    <div class="text-box">
+                        <h3>Localisation</h3>
+                        <p>Cotonou · Coaching en ligne disponible</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="social-links">
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://www.tiktok.com/@_christ.fitness?_r=1&_t=ZS-94KXEZbEMTp" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+
+            <!-- Garantie -->
+            <div style="margin-top:36px;background:var(--red-glow);border:1px solid var(--border-red);padding:24px;border-radius:var(--radius);">
+                <div style="display:flex;align-items:center;gap:12px;margin-bottom:8px;">
+                    <i class="fa-solid fa-shield-halved" style="color:var(--red);font-size:1.2rem;"></i>
+                    <strong style="font-family:var(--font-display);font-size:0.9rem;letter-spacing:0.08em;text-transform:uppercase;">Séance Découverte Offerte</strong>
+                </div>
+                <p style="font-size:0.85rem;color:var(--white-muted);">Première consultation de 30 minutes entièrement gratuite pour définir vos objectifs ensemble.</p>
+            </div>
+        </div>
+
+        <!-- FORMULAIRE -->
+        <div class="contact-form-box reveal reveal-delay-2">
+            <h2>ÉCRIVEZ-<span style="color:var(--red)">MOI</span></h2>
+
+            <!-- Form visible -->
+            <form id="contact-form" novalidate>
+                <div class="form-group">
+                    <label for="name">Nom Complet <span style="color:var(--red)">*</span></label>
+                    <input type="text" id="name" name="name" placeholder="Jean Dupont" autocomplete="name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Adresse Email <span style="color:var(--red)">*</span></label>
+                    <input type="email" id="email" name="email" placeholder="jean@email.fr" autocomplete="email">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Téléphone</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+33 6 00 00 00 00" autocomplete="tel">
+                </div>
+                <div class="form-group">
+                    <label for="objectif">Mon Objectif <span style="color:var(--red)">*</span></label>
+                    <select id="objectif" name="objectif">
+                        <option value="">— Sélectionnez votre objectif —</option>
+                        <option value="perte-poids">Perte de poids</option>
+                        <option value="prise-masse">Prise de masse</option>
+                        <option value="remise-forme">Remise en forme générale</option>
+                        <option value="performance">Performance sportive</option>
+                        <option value="nutrition">Conseil nutritionnel</option>
+                        <option value="en-ligne">Coaching en ligne</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Votre Message <span style="color:var(--red)">*</span></label>
+                    <textarea id="message" name="message" rows="4" placeholder="Parlez-moi de votre situation actuelle et de vos objectifs..."></textarea>
+                </div>
+                <button type="submit" class="btn-submit" id="submit-btn">
+                    <span id="btn-text">Envoyer Mon Message</span>
+                    <span id="btn-spinner" style="display:none;"><i class="fa-solid fa-spinner fa-spin"></i></span>
+                </button>
+            </form>
+
+            <!-- Message de succès -->
+            <div class="form-success" id="form-success">
+                <i class="fa-solid fa-circle-check"></i>
+                <h3>Message Envoyé !</h3>
+                <p>Merci pour votre message. Je vous réponds sous 24h.</p>
+                <button onclick="resetForm()" class="btn" style="margin-top:24px">Envoyer un autre message</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<div class="contact-footer">
+    <p>Réponse garantie sous <span>24h</span> — Accompagnement <span>personnalisé</span> — Résultats <span>prouvés</span></p>
+</div>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <div class="nav-logo" style="margin-bottom:16px"><div class="logo-line"></div>MARC <span>L.</span></div>
+            <p>Coach sportif certifié basé à Paris. Transformations réelles, méthodes éprouvées, suivi personnalisé.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Navigation</h4>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À Propos</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="témoignages.html">Témoignages</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Contact</h4>
+            <ul>
+                <li><a href="tel:+229 01 69 69 82 69">+229  01 69 69 82 69</a></li>
+                <li><a href="mailto:ernaudanagonouga@gmail.com">ernaudanagonouga@gmail.com</a></li>
+                <li><a href="#">Cotonou, Bénin</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2024 Christ Fitness Coach Sportif — Tous droits réservés</p>
+        <p>Fait avec <span style="color:var(--red)">♥</span> Cotonou</p>
+    </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
