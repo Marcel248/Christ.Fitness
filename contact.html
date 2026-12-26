@@ -4,6 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact — Christ Fitness Coach Sportif</title>
+    <meta name="description" content="Contactez Christ Fitness à Cotonou par WhatsApp, téléphone ou e-mail.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contact — Christ Fitness Coach Sportif">
+    <meta property="og:description" content="Contactez Christ Fitness à Cotonou par WhatsApp, téléphone ou e-mail.">
     <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
@@ -55,21 +59,21 @@
                     <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
                     <div class="text-box">
                         <h3>Appelez-moi</h3>
-                        <p><a href="tel:+33612345678">+229 01 69 69 82 69</a></p>
+                        <p><a href="tel:+2290169698269">+229 01 69 69 82 69</a></p>
                     </div>
                 </div>
                 <div class="info-item">
                     <div class="icon-box"><i class="fa-brands fa-whatsapp"></i></div>
                     <div class="text-box">
                         <h3>WhatsApp</h3>
-                        <p><a href="https://wa.me/33612345678" target="_blank">+229 01 61 97 52 64</a></p>
+                        <p><a href="https://wa.me/2290161975264" target="_blank" rel="noopener">+229 01 61 97 52 64</a></p>
                     </div>
                 </div>
                 <div class="info-item">
                     <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
                     <div class="text-box">
                         <h3>Email</h3>
-                        <p><a href="mailto:coach@email.fr">ernaudanagonouga@gmail.com</a></p>
+                        <p><a href="mailto:ernaudanagonouga@gmail.com">ernaudanagonouga@gmail.com</a></p>
                     </div>
                 </div>
                 <div class="info-item">
@@ -82,9 +86,6 @@
             </div>
 
             <div class="social-links">
-                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
                 <a href="https://www.tiktok.com/@_christ.fitness?_r=1&_t=ZS-94KXEZbEMTp" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
             </div>
 
@@ -114,7 +115,7 @@
                 </div>
                 <div class="form-group">
                     <label for="phone">Téléphone</label>
-                    <input type="tel" id="phone" name="phone" placeholder="+33 6 00 00 00 00" autocomplete="tel">
+                    <input type="tel" id="phone" name="phone" placeholder="+229 01 00 00 00 00" autocomplete="tel">
                 </div>
                 <div class="form-group">
                     <label for="objectif">Mon Objectif <span style="color:var(--red)">*</span></label>
@@ -133,7 +134,7 @@
                     <textarea id="message" name="message" rows="4" placeholder="Parlez-moi de votre situation actuelle et de vos objectifs..."></textarea>
                 </div>
                 <button type="submit" class="btn-submit" id="submit-btn">
-                    <span id="btn-text">Envoyer Mon Message</span>
+                    <span id="btn-text">Envoyer sur WhatsApp</span>
                     <span id="btn-spinner" style="display:none;"><i class="fa-solid fa-spinner fa-spin"></i></span>
                 </button>
             </form>
@@ -141,8 +142,9 @@
             <!-- Message de succès -->
             <div class="form-success" id="form-success">
                 <i class="fa-solid fa-circle-check"></i>
-                <h3>Message Envoyé !</h3>
-                <p>Merci pour votre message. Je vous réponds sous 24h.</p>
+                <h3>Plus qu'une étape</h3>
+                <p>Appuyez sur « Envoyer » dans WhatsApp pour transmettre votre message.</p>
+                <p><a id="wa-link" href="#" target="_blank" rel="noopener" style="color:var(--red);text-decoration:underline">WhatsApp ne s'est pas ouvert ? Cliquez ici.</a></p>
                 <button onclick="resetForm()" class="btn" style="margin-top:24px">Envoyer un autre message</button>
             </div>
         </div>
@@ -157,8 +159,8 @@
 <footer class="site-footer">
     <div class="footer-inner">
         <div class="footer-brand">
-            <div class="nav-logo" style="margin-bottom:16px"><div class="logo-line"></div>MARC <span>L.</span></div>
-            <p>Coach sportif certifié basé à Paris. Transformations réelles, méthodes éprouvées, suivi personnalisé.</p>
+            <div class="nav-logo" style="margin-bottom:16px"><div class="logo-line"></div>Christ <span>.Fitness</span></div>
+            <p>Coach sportif basé à Cotonou. Méthodes éprouvées et suivi personnalisé.</p>
         </div>
         <div class="footer-col">
             <h4>Navigation</h4>
@@ -173,17 +175,19 @@
         <div class="footer-col">
             <h4>Contact</h4>
             <ul>
-                <li><a href="tel:+229 01 69 69 82 69">+229  01 69 69 82 69</a></li>
+                <li><a href="tel:+2290169698269">+229 01 69 69 82 69</a></li>
                 <li><a href="mailto:ernaudanagonouga@gmail.com">ernaudanagonouga@gmail.com</a></li>
-                <li><a href="#">Cotonou, Bénin</a></li>
+                <li>Cotonou, Bénin</li>
             </ul>
         </div>
     </div>
     <div class="footer-bottom">
-        <p>© 2024 Christ Fitness Coach Sportif — Tous droits réservés</p>
-        <p>Fait avec <span style="color:var(--red)">♥</span> Cotonou</p>
+        <p>© 2026 Christ Fitness Coach Sportif — Tous droits réservés</p>
+        <p>Fait avec <span style="color:var(--red)">♥</span> à Cotonou</p>
     </div>
 </footer>
+
+<a class="wa-float" href="https://wa.me/2290161975264?text=Bonjour%20Christ%20Fitness%2C%20je%20souhaite%20r%C3%A9server%20ma%20s%C3%A9ance%20d%C3%A9couverte%20gratuite." target="_blank" rel="noopener" aria-label="Nous écrire sur WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
 
 <script src="main.js"></script>
 </body>

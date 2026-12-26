@@ -201,7 +201,7 @@ function initContactForm() {
         return Object.keys(rules).map(id => validateField(id)).every(Boolean);
     }
 
-    form.addEventListener('submit', async (e) => {
+    form.addEventListener('submit', (e) => {
         e.preventDefault();
         if (!validateAll()) {
             showToast('Veuillez corriger les erreurs avant d\'envoyer.', 'error');
@@ -217,13 +217,26 @@ function initContactForm() {
         if (btnSpinner) btnSpinner.style.display = 'inline';
         if (submitBtn)  submitBtn.disabled = true;
 
-        // Simulation envoi (1.5s)
-        await new Promise(r => setTimeout(r, 1500));
+        // Envoi réel : message prérempli dans WhatsApp
+        const val = id => document.getElementById(id).value.trim();
+        const select = document.getElementById('objectif');
+        const texte = [
+            'Bonjour Christ Fitness,',
+            'Nom : ' + val('name'),
+            'E-mail : ' + val('email'),
+            val('phone') ? 'Téléphone : ' + val('phone') : '',
+            'Objectif : ' + select.options[select.selectedIndex].text,
+            '',
+            val('message')
+        ].filter((l, i) => l || i === 5).join('\n');
+        const url = 'https://wa.me/2290161975264?text=' + encodeURIComponent(texte);
 
-        // Succès
+        const link = document.getElementById('wa-link');
+        if (link) link.href = url;
+        window.open(url, '_blank', 'noopener');
+
         form.style.display = 'none';
         if (success) success.style.display = 'block';
-        showToast('Message envoyé ! Je vous répondrai sous 24h.', 'success');
     });
 
     // Réinitialisation
